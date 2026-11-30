@@ -4,7 +4,10 @@ Data: tools/nieuws.json (feiten, bronnen) + tools/nieuws-en.json (vertaling per 
 NEN = json.load(open(R + 'tools/nieuws-en.json', encoding='utf-8'))
 
 def e_item(i):
-    t = NEN['items'][i['titel']]
+    t = NEN['items'].get(i['titel'])
+    if t is None:  # nog niet vertaald: toon het Nederlandse bericht en meld het bij het bouwen
+        print('WAARSCHUWING: geen Engelse vertaling in tools/nieuws-en.json voor:', i['titel'])
+        t = {'titel': i['titel'], 'tekst': i['tekst'], 'praktijk': i.get('praktijk'), 'label': i['label'], 'bron': [n for n, _ in i['bron']]}
     return dict(i, titel_en=t['titel'], tekst_en=t['tekst'], praktijk_en=t['praktijk'], label_en=t['label'], bron_en=[(n, u) for n, (_, u) in zip(t['bron'], i['bron'])])
 def e_id(i): return i['datum'] + '-' + slug(i['titel_en'])[:60].rstrip('-')
 def e_mpad(mm): return f'news-{mm}.html'
@@ -36,13 +39,13 @@ for n, m in enumerate(E_MONTHS):
     pad = e_mpad(m['maand']); naam = e_mnaam(m['maand'])
     nieuwer = E_MONTHS[n - 1] if n > 0 else None; ouder = E_MONTHS[n + 1] if n + 1 < len(E_MONTHS) else None
     dat = max(i['datum'] for i in m['items']); k = len(m['items'])
-    inh = (f'    <p class="lead">{html.escape(NEN["maanden"][m["maand"]])}</p>\n'
+    inh = (f'    <p class="lead">{html.escape(NEN["maanden"].get(m["maand"], m["samenvatting"]))}</p>\n'
            f'    <p class="meta-regel">{k} {"item" if k == 1 else "items"} · reference date for legislation {PEIL_EN}</p>\n'
            + ''.join(e_item_html(i, 'h2') for i in m['items'])
            + '    <nav class="nb-blader" aria-label="Other months">' + (f'<a href="{e_mpad(ouder["maand"])}">← {e_mnaam(ouder["maand"])}</a>' if ouder else '<span></span>')
            + '<a href="news.html">All months</a>' + (f'<a href="{e_mpad(nieuwer["maand"])}">{e_mnaam(nieuwer["maand"])} →</a>' if nieuwer else '<span></span>') + '</nav>\n  '
            + NIEUWSBRIEVEN_E + NB_NOOT_E)
-    t = f'Wft news {naam}: what changed for advisers'; o = f'The current Wft news of {naam}: {NEN["maanden"][m["maand"]]}'
+    t = f'Wft news {naam}: what changed for advisers'; o = f'The current Wft news of {naam}: {NEN["maanden"].get(m["maand"], m["samenvatting"])}'
     pagina_e(pad, t, o, f'Wft news {naam}', 'News per month', inh, actief='news.html', ld=ld_news_e(pad, t, o, m['items'], dat), datum=dat, kruimel=f'News {naam}', og_type='article')
 
 alle_e = [i for m in E_MONTHS for i in m['items']]
@@ -53,7 +56,7 @@ inh = ('    <p class="lead">Every month the current news for financial advisers:
        '    <h2>Latest items</h2>\n' + ''.join(e_item_html(i) for i in laatste_e)
        + '    <h2 id="news-per-module">News per module</h2>\n    <ul class="kolommen">' + ''.join(f'<li><a href="{e_modpad(x["id"])}">Wft {html.escape(x["naam"])}</a> ({len(mod_items_e(x["id"]))})</li>' for x in MODS_E if mod_items_e(x['id'])) + '</ul>\n'
        + '    <h2 id="news-per-month">News per month</h2>\n    <div class="kaarten">'
-       + ''.join(f'<article class="kaart"><h3><a href="{e_mpad(m["maand"])}">{e_mnaam(m["maand"])}</a></h3><p>{html.escape(NEN["maanden"][m["maand"]])}</p></article>' for m in E_MONTHS)
+       + ''.join(f'<article class="kaart"><h3><a href="{e_mpad(m["maand"])}">{e_mnaam(m["maand"])}</a></h3><p>{html.escape(NEN["maanden"].get(m["maand"], m["samenvatting"]))}</p></article>' for m in E_MONTHS)
        + '</div>\n    <p class="klein">Months without confirmed news are not listed. For the quarterly overview per module: <a href="whats-new.html">What’s new</a>.</p>\n  ' + NIEUWSBRIEVEN_E + NB_NOOT_E)
 pagina_e('news.html', 'Wft news per month for financial advisers', 'Every month the current news on the Wft, BGfo, TRHK, PE and exams, with an official source and what it means for you.', 'Wft news', 'Current, month by month', inh,
          actief='news.html', ld=ld_news_e('news.html', 'Wft news per month', 'The current Wft news per month.', alle_e, dat_e), datum=dat_e, kruimel='News')
