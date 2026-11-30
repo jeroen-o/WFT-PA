@@ -4,6 +4,10 @@ Data: tools/nieuws.json. Elk bericht heeft een officiële bron. Wordt via exec g
 
 NIEUWS = json.load(open(R + 'tools/nieuws.json', encoding='utf-8'))['maanden']
 NIEUWS.sort(key=lambda m: m['maand'], reverse=True)
+# Engelse tegenhangers (voor taalknop en hreflang)
+EN_PAD['nieuws.html'] = 'news.html'
+for _m in NIEUWS: EN_PAD[f'nieuws-{_m["maand"]}.html'] = f'news-{_m["maand"]}.html'
+for _x in MODS: EN_PAD[f'nieuws-module-{_x["id"]}.html'] = f'news-module-{_x["id"]}.html'
 for _m in NIEUWS: _m['items'].sort(key=lambda i: i['datum'], reverse=True)
 NIEUWS_LAATSTE = max(i['datum'] for m in NIEUWS for i in m['items'])
 NAAM_MOD = {m['id']: m['naam'] for m in MODS}
