@@ -29,7 +29,7 @@ VRAGEN_EN = node_json("global.window={};for(const f of process.argv.slice(1))eva
 VRAGEN_V_EN = {m['id']: hashlib.sha1(open(R + f'assets/js/vragen-en/{m["id"]}.js', 'rb').read()).hexdigest()[:8] for m in MODS if m['id'] in VRAGEN_EN}
 
 # ---------- kader: header, footer, head ----------
-NAV_E = [('index.html', 'Home'), ('quiz.html', 'Quiz'), ('index.html#modules', 'Modules'), ('pe-explained.html', 'PE explained'), ('whats-new.html', 'What’s new'),
+NAV_E = [('index.html', 'Home'), ('quiz.html', 'Quiz'), ('index.html#modules', 'Modules'), ('pe-explained.html', 'PE explained'), ('whats-new.html', 'What’s new'), ('news.html', 'News'),
          ('glossary.html', 'Glossary'), ('about.html', 'About DFO BV'), ('search.html', 'Search')]
 
 def header_e(actief='', pad=''):
@@ -55,7 +55,7 @@ FOOTER_E = (partnerband('Our partners', '/', 'Lenders', 'opens in a new tab') + 
     '      <div class="foot-merk"><p class="foot-titel">Wft Permanent Actueel</p><p>Free practice test for advisers and client-facing employees. Knowledge up to date, every quarter again.</p>'
     '<p><a class="btn btn-white" href="quiz.html">Start the quiz</a></p></div>\n'
     '      <nav aria-label="Quiz and knowledge"><p class="foot-kop">Quiz and knowledge</p><ul><li><a href="quiz.html">Quiz</a></li><li><a href="index.html#modules">Modules</a></li>'
-    '<li><a href="whats-new.html">What’s new</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="index.html#tip">Tip your colleagues</a></li><li><a href="index.html#check">Which modules do I need?</a></li><li><a href="pe-explained.html">PE explained</a></li><li><a href="/wetgeving.html" hreflang="nl" lang="nl">Legislation (Dutch)</a></li><li><a href="faq.html">FAQ</a></li></ul></nav>\n'
+    '<li><a href="news.html">News per month</a></li><li><a href="whats-new.html">What’s new</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="index.html#tip">Tip your colleagues</a></li><li><a href="index.html#check">Which modules do I need?</a></li><li><a href="pe-explained.html">PE explained</a></li><li><a href="/wetgeving.html" hreflang="nl" lang="nl">Legislation (Dutch)</a></li><li><a href="faq.html">FAQ</a></li></ul></nav>\n'
     '      <nav aria-label="DFO"><p class="foot-kop">DFO</p><ul><li><a href="/compliance.html" hreflang="nl" lang="nl">DFO Compliance (Dutch)</a></li><li><a href="/opleidingen.html" hreflang="nl" lang="nl">DFO Training (Dutch)</a></li>'
     '<li><a href="https://www.dfobv.nl/ons-team/"' + EXT + '>Our team</a></li><li><a href="https://www.dfosignalen.nl/"' + EXT + '>DFO Signalen</a></li><li><a href="https://www.dfobv.nl/product/nieuwsbrief-wft/"' + EXT + '>Nieuwsbrief Wft</a></li><li><a href="https://kennisbank.dfobv.nl/"' + EXT + '>DFO Knowledge base</a></li></ul></nav>\n'
     '      <div><p class="foot-kop">Contact</p><address>DFO BV<br>De Wel 14–16<br>3871 MV Hoevelaken, the Netherlands<br><a href="tel:+31332580460">+31 33 258 04 60</a><br><a href="mailto:info@dfobv.nl">info@dfobv.nl</a><br>'
