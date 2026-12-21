@@ -12,15 +12,15 @@
 
 ## Modules
 
-- [Wft Basis](https://pa-wft.nl/module-basis.html): De verplichte fundering voor iedereen met klantcontact in de financiële dienstverlening. Laatst bijgewerkt 27 november 2026.
-- [Wft Consumptief Krediet](https://pa-wft.nl/module-consumptief-krediet.html): Voor wie informeert of adviseert over leningen en kredieten. Laatst bijgewerkt 27 november 2026.
-- [Wft Schadeverzekering Particulier](https://pa-wft.nl/module-schade-particulier.html): Particuliere schadeverzekeringen: auto, woon, reis en meer. Laatst bijgewerkt 27 november 2026.
-- [Wft Schadeverzekering Zakelijk](https://pa-wft.nl/module-schade-zakelijk.html): Bedrijfsmatige en zakelijke schadeverzekeringen. Laatst bijgewerkt 27 november 2026.
-- [Wft Vermogen](https://pa-wft.nl/module-vermogen.html): Vermogensopbouw, sparen en beleggen. Laatst bijgewerkt 27 november 2026.
-- [Wft Hypothecair Krediet](https://pa-wft.nl/module-hypothecair-krediet.html): Voor hypotheekadviseurs en -ondersteuners. Laatst bijgewerkt 27 november 2026.
-- [Wft Inkomen](https://pa-wft.nl/module-inkomen.html): Verzuim, arbeidsongeschiktheid en inkomensvoorzieningen. Laatst bijgewerkt 27 november 2026.
-- [Wft Pensioen](https://pa-wft.nl/module-pensioen.html): Voor medewerkers en adviseurs in de pensioendienstverlening. Laatst bijgewerkt 27 november 2026.
-- [Wft Zorgverzekering](https://pa-wft.nl/module-zorgverzekering.html): (Aanvullende) zorgverzekeringen. Laatst bijgewerkt 27 november 2026.
+- [Wft Basis](https://pa-wft.nl/module-basis.html): De verplichte fundering voor iedereen met klantcontact in de financiële dienstverlening. Laatst bijgewerkt 21 december 2026.
+- [Wft Consumptief Krediet](https://pa-wft.nl/module-consumptief-krediet.html): Voor wie informeert of adviseert over leningen en kredieten. Laatst bijgewerkt 21 december 2026.
+- [Wft Schadeverzekering Particulier](https://pa-wft.nl/module-schade-particulier.html): Particuliere schadeverzekeringen: auto, woon, reis en meer. Laatst bijgewerkt 21 december 2026.
+- [Wft Schadeverzekering Zakelijk](https://pa-wft.nl/module-schade-zakelijk.html): Bedrijfsmatige en zakelijke schadeverzekeringen. Laatst bijgewerkt 21 december 2026.
+- [Wft Vermogen](https://pa-wft.nl/module-vermogen.html): Vermogensopbouw, sparen en beleggen. Laatst bijgewerkt 21 december 2026.
+- [Wft Hypothecair Krediet](https://pa-wft.nl/module-hypothecair-krediet.html): Voor hypotheekadviseurs en -ondersteuners. Laatst bijgewerkt 21 december 2026.
+- [Wft Inkomen](https://pa-wft.nl/module-inkomen.html): Verzuim, arbeidsongeschiktheid en inkomensvoorzieningen. Laatst bijgewerkt 21 december 2026.
+- [Wft Pensioen](https://pa-wft.nl/module-pensioen.html): Voor medewerkers en adviseurs in de pensioendienstverlening. Laatst bijgewerkt 21 december 2026.
+- [Wft Zorgverzekering](https://pa-wft.nl/module-zorgverzekering.html): (Aanvullende) zorgverzekeringen. Laatst bijgewerkt 21 december 2026.
 
 ## Belangrijke datums
 
@@ -53,6 +53,7 @@
 
 ## Nieuws per maand
 
+- [Wft-nieuws december 2026](https://pa-wft.nl/nieuws-2026-12.html): De AFM stelde de toetsrente voor het eerste kwartaal van 2027 vast, de Eerste Kamer gaat verder met CCD II en het ministerie consulteert de wijzigingsregeling van de toetstermen vanaf 1 april 2027.
 - [Wft-nieuws november 2026](https://pa-wft.nl/nieuws-2026-11.html): De richtlijn consumentenkrediet (CCD II) is van toepassing, de Eerste Kamer behandelt de Nederlandse wet nog, en het ministerie consulteert een hoger tarief voor het Wft-examen.
 - [Wft-nieuws oktober 2026](https://pa-wft.nl/nieuws-2026-10.html): De Tweede Kamer nam de Implementatiewet CCD II aan; het CDFD publiceerde de examenstatistieken en het advies over de Wft-examens vanaf 1 april 2027.
 - [Wft-nieuws september 2026](https://pa-wft.nl/nieuws-2026-09.html): De AFM stelde de toetsrente voor het vierde kwartaal vast en de Tweede Kamer hield het wetgevingsoverleg over CCD II.
