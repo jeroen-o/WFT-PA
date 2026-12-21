@@ -6,7 +6,8 @@
   "2026-08": "New BGfo rules for financial services contracts concluded at a distance.",
   "2026-07": "Outsourcing rules for financial service providers in the BGfo enter into force, and new exam statistics from the CDFD.",
   "2026-06": "The CDFD asked for input for the PE exams from 1 April 2027.",
-  "2026-04": "New final and exam terms and renewed PE exams from 1 April; the CCD II bill went to the House of Representatives."
+  "2026-04": "New final and exam terms and renewed PE exams from 1 April; the CCD II bill went to the House of Representatives.",
+  "2026-12": "The AFM set the mortgage test rate for the first quarter of 2027, the Senate continues with CCD II and the ministry is consulting on the amending regulation for the exam terms from 1 April 2027."
  },
  "items": {
   "CCD II in de Eerste Kamer: nota naar aanleiding van het verslag ontvangen": {
@@ -137,6 +138,33 @@
    "bron": [
     "CDFD — Wft PE exams renewed from 1 April 2026",
     "CDFD — downloads"
+   ]
+  },
+  "CCD II: Eerste Kamer houdt inbreng voor het tweede verslag": {
+   "titel": "CCD II: Senate submits input for the second report",
+   "tekst": "On 15 December 2026 the Senate Finance Committee submitted its input for the second report on the Act implementing the revised Consumer Credit Directive. The report is being drafted. The bill is not yet law: the Senate still has to complete its consideration and entry into force then follows by royal decree.",
+   "praktijk": "Follow the proceedings and watch for the final text and the date of entry into force. Until then the current Dutch rules remain leading.",
+   "label": "Legislation",
+   "bron": [
+    "Senate — bill 36.924"
+   ]
+  },
+  "AFM: toetsrente hypotheken eerste kwartaal 2027 is 5%": {
+   "titel": "AFM: mortgage test rate for the first quarter of 2027 is 5%",
+   "tekst": "Every quarter the AFM sets the test rate for mortgages with a fixed-rate period shorter than ten years. For the first quarter of 2027 it is 5%. Mortgage providers use it for the financing burden and the permitted financing burden. If the quoted debit interest rate is higher than the test rate, they calculate with the quoted rate.",
+   "praktijk": "Use the test rate of the quarter in which the application falls for every calculation. Also read the explanation of the lending standards on the TRHK page.",
+   "label": "Supervision",
+   "bron": [
+    "AFM — mortgage test rate first quarter 2027"
+   ]
+  },
+  "Consultatie wijzigingsregeling eind- en toetstermen Wft 2027": {
+   "titel": "Consultation on the amending regulation for final and exam terms Wft 2027",
+   "tekst": "On 1 December 2026 the Ministry of Finance started the consultation on the amending regulation for final and exam terms Wft 2027. It contains the proposed changes to the exam terms that apply from 1 April 2027 and a list of the exam terms from which the PE and Special exams from 1 April 2027 to 1 April 2028 will be put together. The three additional topics where the CDFD suspects a knowledge gap (complexity of the owner-occupied home regime, disability insurance for the entrepreneur and business interruption insurance) were not adopted: for now the ministry limits itself to the regular developments. The CDFD does ask the market to include these topics, for example in continuing education.",
+   "praktijk": "Include the three topics in your own knowledge maintenance and look at the proposed exam terms per module. The regulation is still a proposal.",
+   "label": "PE and competence",
+   "bron": [
+    "CDFD — Consultation on the amending regulation for final and exam terms Wft"
    ]
   }
  }
