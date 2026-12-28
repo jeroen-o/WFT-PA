@@ -40,14 +40,6 @@
   "url": "https://www.dfobv.nl/agenda/"
  },
  {
-  "titel": "Workshop Risicogericht adviseren van MKB bedrijven",
-  "datum": "2027-01-28",
-  "start": "10:00",
-  "eind": "15:30",
-  "locatie": "Hoevelaken",
-  "url": "https://www.dfobv.nl/agenda/"
- },
- {
   "titel": "Opleiding Zakelijk Financieren Niveau I",
   "datum": "2027-01-29",
   "start": "09:30",
@@ -152,6 +144,14 @@
   "url": "https://www.dfobv.nl/agenda/"
  },
  {
+  "titel": "Workshop Risicogericht adviseren van MKB bedrijven",
+  "datum": "2027-03-11",
+  "start": "10:00",
+  "eind": "15:30",
+  "locatie": "Hoevelaken",
+  "url": "https://www.dfobv.nl/agenda/"
+ },
+ {
   "titel": "Start vierdaagse opleiding Adviseur Schade Zakelijk",
   "datum": "2027-03-11",
   "start": "13:30",
@@ -164,6 +164,14 @@
   "datum": "2027-03-18",
   "start": "09:30",
   "eind": "13:00",
+  "locatie": "Hoevelaken",
+  "url": "https://www.dfobv.nl/agenda/"
+ },
+ {
+  "titel": "DFO Compliance: Het hele AFM vergunningentraject doorgenomen in een dagdeel",
+  "datum": "2027-03-18",
+  "start": "11:00",
+  "eind": "14:00",
   "locatie": "Hoevelaken",
   "url": "https://www.dfobv.nl/agenda/"
  },
@@ -192,7 +200,15 @@
   "url": "https://www.dfobv.nl/agenda/"
  },
  {
-  "titel": "Opleiding Wwft & Sanctiewet (Eindhoven)",
+  "titel": "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+  "datum": "2027-03-25",
+  "start": "09:30",
+  "eind": "13:00",
+  "locatie": "Eindhoven",
+  "url": "https://www.dfobv.nl/agenda/"
+ },
+ {
+  "titel": "Opleiding Wwft & Sanctiewet",
   "datum": "2027-03-25",
   "start": "13:30",
   "eind": "17:00",
@@ -212,6 +228,14 @@
   "datum": "2027-05-20",
   "start": "09:30",
   "eind": "17:00",
+  "locatie": "Hoevelaken",
+  "url": "https://www.dfobv.nl/agenda/"
+ },
+ {
+  "titel": "DFO Compliance: Het hele AFM vergunningentraject doorgenomen in een dagdeel",
+  "datum": "2027-05-20",
+  "start": "11:00",
+  "eind": "14:00",
   "locatie": "Hoevelaken",
   "url": "https://www.dfobv.nl/agenda/"
  }

@@ -2,8 +2,41 @@
  "maanden": [
   {
    "maand": "2026-12",
-   "samenvatting": "De AFM stelde de toetsrente voor het eerste kwartaal van 2027 vast, de Eerste Kamer gaat verder met CCD II en het ministerie consulteert de wijzigingsregeling van de toetstermen vanaf 1 april 2027.",
+   "samenvatting": "De AFM stelde de toetsrente voor het eerste kwartaal van 2027 vast, de Eerste Kamer bracht het tweede verslag over CCD II uit, het ministerie consulteert de toetstermen vanaf 1 april 2027 en de AMLA publiceerde richtsnoeren over witwassen.",
    "items": [
+    {
+     "datum": "2026-12-18",
+     "label": "Wetgeving",
+     "titel": "CCD II: Eerste Kamercommissie brengt tweede verslag uit",
+     "tekst": "De Eerste Kamercommissie voor Financiën heeft op 18 december 2026 het tweede verslag uitgebracht over de Implementatiewet herziene richtlijn consumentenkrediet en wacht op de nota naar aanleiding van dat tweede verslag. Het wetsvoorstel is nog geen wet: de Eerste Kamer moet de behandeling nog afronden en de inwerkingtreding volgt daarna bij koninklijk besluit.",
+     "praktijk": "Volg de behandeling en let op de definitieve tekst en de datum van inwerkingtreding. Tot die tijd blijft de huidige Nederlandse regelgeving leidend.",
+     "modules": [
+      "consumptief-krediet",
+      "basis"
+     ],
+     "bron": [
+      [
+       "Eerste Kamer — wetsvoorstel 36.924",
+       "https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene"
+      ]
+     ]
+    },
+    {
+     "datum": "2026-12-22",
+     "label": "Toezicht",
+     "titel": "AMLA publiceert richtsnoeren en start consultaties over de nieuwe Europese anti-witwasregels",
+     "tekst": "De Europese toezichthouder AMLA heeft twee richtsnoeren gepubliceerd, over de bedrijfsbrede risicobeoordeling (BWRA) en over voortdurende monitoring van zakelijke relaties, en twee openbare consultaties gestart over lagere regelgeving. De nieuwe Europese regels gaan grotendeels op 10 juli 2027 gelden. De eerste consultatie gaat over concept-richtsnoeren voor uitbesteding en voor het steunen op cliëntonderzoek van andere verplichte entiteiten en loopt tot en met 26 februari 2027; de tweede over risicofactoren en indicatoren voor verdachte transacties. In Nederland is de Implementatiewet ter voorkoming van witwassen en terrorismefinanciering bij de Tweede Kamer ingediend. De AFM vraagt instellingen kennis te nemen van deze ontwikkelingen en waar relevant aan de consultaties deel te nemen.",
+     "praktijk": "Kijk of jouw kantoor een bedrijfsbrede risicobeoordeling heeft en hoe je cliënten blijft monitoren. De regels gelden nog niet; het gaat om voorbereiding.",
+     "modules": [
+      "basis"
+     ],
+     "bron": [
+      [
+       "AFM — AMLA richtsnoeren en consultaties",
+       "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-amla-richtsnoeren-consultaties"
+      ]
+     ]
+    },
     {
      "datum": "2026-12-15",
      "label": "Wetgeving",
