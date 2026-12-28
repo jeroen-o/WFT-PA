@@ -7,7 +7,7 @@
   "2026-07": "Outsourcing rules for financial service providers in the BGfo enter into force, and new exam statistics from the CDFD.",
   "2026-06": "The CDFD asked for input for the PE exams from 1 April 2027.",
   "2026-04": "New final and exam terms and renewed PE exams from 1 April; the CCD II bill went to the House of Representatives.",
-  "2026-12": "The AFM set the mortgage test rate for the first quarter of 2027, the Senate continues with CCD II and the ministry is consulting on the amending regulation for the exam terms from 1 April 2027."
+  "2026-12": "The AFM set the mortgage test rate for the first quarter of 2027, the Senate committee issued the second report on CCD II, the ministry is consulting on the exam terms from 1 April 2027 and the AMLA published guidelines on money laundering."
  },
  "items": {
   "CCD II in de Eerste Kamer: nota naar aanleiding van het verslag ontvangen": {
@@ -165,6 +165,24 @@
    "label": "PE and competence",
    "bron": [
     "CDFD — Consultation on the amending regulation for final and exam terms Wft"
+   ]
+  },
+  "AMLA publiceert richtsnoeren en start consultaties over de nieuwe Europese anti-witwasregels": {
+   "titel": "AMLA publishes guidelines and starts consultations on the new European anti-money-laundering rules",
+   "tekst": "The European authority AMLA has published two guidelines, on the business-wide risk assessment (BWRA) and on ongoing monitoring of business relationships, and has started two public consultations on lower-level regulation. The new European rules will largely apply from 10 July 2027. The first consultation concerns draft guidelines on outsourcing and on relying on customer due diligence carried out by other obliged entities and runs until 26 February 2027; the second concerns risk factors and indicators of suspicious transactions. In the Netherlands the Act implementing the anti-money-laundering and counter-terrorist-financing rules has been submitted to the House of Representatives. The AFM asks institutions to take note of these developments and, where relevant, take part in the consultations.",
+   "praktijk": "Check whether your firm has a business-wide risk assessment and how you keep monitoring clients. The rules do not apply yet; this is preparation.",
+   "label": "Supervision",
+   "bron": [
+    "AFM — AMLA guidelines and consultations"
+   ]
+  },
+  "CCD II: Eerste Kamercommissie brengt tweede verslag uit": {
+   "titel": "CCD II: Senate committee issues second report",
+   "tekst": "On 18 December 2026 the Senate Finance Committee issued the second report on the Act implementing the revised Consumer Credit Directive and is waiting for the government's reply to that second report. The bill is not yet law: the Senate still has to complete its consideration and entry into force then follows by royal decree.",
+   "praktijk": "Follow the proceedings and watch for the final text and the date of entry into force. Until then the current Dutch rules remain leading.",
+   "label": "Legislation",
+   "bron": [
+    "Senate — bill 36.924"
    ]
   }
  }
